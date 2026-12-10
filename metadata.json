@@ -1,0 +1,6 @@
+{
+  "name": "เปิดภาพปริศนา ทายยุควิวัฒนาการของเทคโนโลยี",
+  "description": "เกมการเรียนรู้แบบ Interactive สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 1 วิชาการออกแบบและเทคโนโลยี เรื่อง วิวัฒนาการของเทคโนโลยี",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
